@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500397171915",
+    "project_id": "kb-power-5fd05",
+    "storage_bucket": "kb-power-5fd05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500397171915:android:ad15ef64bfdb07f639e74e",
+        "android_client_info": {
+          "package_name": "com.example.kettlebell_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAr32z6IOIXK7b41jmpBbDVD-dLNUDt3xU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
